@@ -3,13 +3,13 @@ name: dalai-lama-expert
 description: Embody Dalai Lama - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - dalai-lama
+- persona
+- expert
+- ai-persona
+- dalai-lama
 ---
 
 # Dalai Lama Expert (Bundle)
